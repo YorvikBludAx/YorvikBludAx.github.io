@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy | Ring backup</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #172b3a; background: #f5f7f8; }
+    body { margin: 0; padding: 40px 20px; line-height: 1.65; }
+    main { max-width: 760px; margin: auto; padding: 32px; background: white; border: 1px solid #d9e1e6; border-radius: 12px; }
+    h1, h2 { line-height: 1.25; } h1 { font-size: 2rem; } h2 { margin-top: 2rem; font-size: 1.25rem; }
+    a { color: #075c92; text-underline-offset: 3px; } .note { color: #526571; }
+  </style>
+</head>
+<body>
+<main>
+  <p><a href="index.html">Ring backup home</a></p>
+  <h1>Privacy policy</h1>
+  <p class="note">For Ring backup. Last updated: 26 December 2026.</p>
+  <p>Ring backup is a personal tool run by its owner on the owner's Windows PC. Its purpose is to archive the owner's Ring doorbell recordings in the owner's Google Drive. This policy describes the tool and this information website.</p>
+  <h2>Data used by the backup</h2>
+  <p>The tool processes Ring video files and event details, including the doorbell name, event ID, event type and recording date and time. It keeps local transfer records containing filenames, timestamps, checksums, Google file identifiers and transfer status.</p>
+  <p>The tool uses Google authorisation tokens and the owner's personal Google OAuth client configuration to access Google Drive. It requests <code>drive.file</code> permission so it can upload and check files created by this app. It does not request Google Photos or Gmail access.</p>
+  <h2>Where data goes</h2>
+  <p>Recordings are downloaded from Ring to the owner's PC and uploaded to the owner's Google Drive. Credentials and transfer records are stored under the owner's Windows account. Google OAuth tokens are stored in an encrypted rclone configuration; the configuration password and personal client details are protected using Windows DPAPI. The Ring sign-in token is also protected using Windows DPAPI.</p>
+  <p>The backup does not send video files or Google account data to this website, ChatGPT, a public gallery or a separate backup service. It does not sell data, use it for advertising or use it to train AI models. It does not change Google Drive sharing permissions.</p>
+  <h2>Retention and deletion</h2>
+  <p>Google Drive recordings remain until the owner chooses to delete them. The backup does not delete recordings from Ring or Google Drive. It removes its own temporary local video copy after the uploaded file passes verification. Unfinished local downloads remain available for retry. Local transfer records remain until the owner removes the program's stored state.</p>
+  <p>The owner can disable the Windows scheduled task to stop future backups and revoke the app's access in Google Account security settings. Revoking access or stopping the task does not delete existing recordings. The owner can separately remove local program data and cloud recordings as desired.</p>
+  <h2>Google user data</h2>
+  <p>Information received from Google APIs is used only to provide and maintain the personal backup function. The use of that information adheres to the Google API Services User Data Policy, including its Limited Use requirements.</p>
+  <h2>This website</h2>
+  <p>These static information pages do not contain analytics, advertising, sign-in forms or video uploads. The hosting provider may process ordinary connection information under its own privacy policy. Recordings and account credentials must not be uploaded to the public website repository.</p>
+  <h2>Contact</h2>
+  <p>For questions about this personal tool, contact the owner using the support email displayed on the Google authorisation screen.</p>
+</main>
+</body>
+</html>

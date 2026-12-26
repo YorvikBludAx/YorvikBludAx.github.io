@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ring backup</title>
+  <meta name="description" content="Information about a personal Windows tool that archives Ring doorbell recordings to the owner's Google Drive.">
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #172b3a; background: #f5f7f8; }
+    body { margin: 0; padding: 40px 20px; line-height: 1.65; }
+    main { max-width: 760px; margin: auto; padding: 32px; background: white; border: 1px solid #d9e1e6; border-radius: 12px; }
+    h1, h2 { line-height: 1.25; } h1 { font-size: 2rem; } h2 { margin-top: 2rem; font-size: 1.25rem; }
+    a { color: #075c92; text-underline-offset: 3px; } .note { color: #526571; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Ring backup</h1>
+  <p>A personal Windows tool that copies the owner's Ring doorbell recordings to the owner's Google Drive for longer-term storage.</p>
+  <h2>What the tool does</h2>
+  <p>The tool runs on the owner's Windows PC. It downloads available Ring recordings, uploads unchanged video files to a folder named <strong>Ring recordings</strong> in Google Drive, and checks each cloud copy's size and checksum. It keeps a local record of completed transfers to prevent duplicate uploads and to resume unfinished work.</p>
+  <p>The intended schedule is daily at 04:00 UK time, with catch-up after Windows sign-in. The PC must be powered on, connected to the internet and signed in. The backup cannot recover recordings that have already expired from Ring.</p>
+  <h2>Why it requests Google access</h2>
+  <p>The tool requests the Google Drive <code>drive.file</code> permission to create and manage files and folders belonging to this app. It uses that access to upload recordings and check the files it has created. It does not request access to Gmail, Google Photos or every existing file in the owner's Drive.</p>
+  <h2>Private recordings</h2>
+  <p>This website provides information about the tool. It does not host recordings, accept sign-ins or collect account credentials. The tool does not make Google Drive recordings public or change their sharing permissions.</p>
+  <p>Ring backup is a personal project. It is not an official Ring or Google product. It uses a community Ring library and rclone to perform the transfers.</p>
+  <p><a href="privacy.html">Read the privacy policy</a></p>
+  <p class="note">For questions, use the support email shown on the app's Google authorisation screen. This project is intended for the owner's personal use.</p>
+</main>
+</body>
+</html>
